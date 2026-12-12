@@ -1,3 +1,6 @@
 ms-entropy>=1.4.2
 msgpack>=1.1.2
 numpy>=2.4.3
+lxml
+pyteomics
+psims
